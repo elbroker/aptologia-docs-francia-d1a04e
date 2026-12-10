@@ -1,0 +1,16 @@
+# Venta en Centre-ville, Aix-les-Bains (Francia): precio mediano 254.000 € y 4.404 € por m² (diciembre de 2026)
+
+Índice de precios de venta de vivienda en Centre-ville, Aix-les-Bains (Francia) con 65 avisos únicos vigentes en diciembre de 2026. El precio mediano pedido es 254.000 € (US$ 274.950), con 65 avisos únicos. La mitad central de los avisos está entre 149.500 € y 399.000 €: el rango intercuartílico equivale al 98,2 % de la mediana. El precio mediano por metro cuadrado es 4.404 € (US$ 4.767), con 65 avisos que informan el área. Incluye mediana, cuartiles y precio por m² por tipo de inmueble, en moneda local y en dólares. Datos agregados descargables en CSV y JSON con licencia CC BY 4.0.
+
+## Qué dicen los datos
+
+- El precio mediano pedido es 254.000 € (US$ 274.950), con 65 avisos únicos.
+- La mitad central de los avisos está entre 149.500 € y 399.000 €: el rango intercuartílico equivale al 98,2 % de la mediana.
+- El precio mediano por metro cuadrado es 4.404 € (US$ 4.767), con 65 avisos que informan el área.
+- Apartamentos: mediana 294.000 €, 4.213 €/m² (n = 45).
+
+**Muestra:** 65 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/indice-precios-venta-centre-ville-aix-les-bains-francia](https://www.aptologia.com/estudios/indice-precios-venta-centre-ville-aix-les-bains-francia)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
