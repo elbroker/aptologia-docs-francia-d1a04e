@@ -1,0 +1,16 @@
+# Alquiler en Clermont-Ferrand (Francia) vs Málaga (España): Málaga (España) es 2,5 veces más caro en dólares (diciembre de 2026)
+
+Comparación del precio mediano de alquiler de vivienda entre Clermont-Ferrand (Francia) (US$ 639, n = 452) y Málaga (España) (US$ 1.618, n = 605) en diciembre de 2026. Málaga (España) es 2,5 veces más cara que Clermont-Ferrand (Francia) en dólares. Por m²: US$ 15,0 frente a US$ 21,0. Ajustado por poder de compra (PPA), la relación es 3,1. Datos en CSV y JSON (CC BY 4.0).
+
+## Lo que encontramos
+
+- Clermont-Ferrand (Francia): mediana 590 € (US$ 639).
+- Málaga (España): mediana 1.495 € (US$ 1.618).
+- Por m²: US$ 15,0 en Clermont-Ferrand (Francia) y US$ 21,0 en Málaga (España).
+- Ajustado por PPA: 805,5 y 2.459,5 dólares internacionales.
+
+**Muestra:** 1.057 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-alquiler-clermont-ferrand-fr-vs-malaga-es](https://www.aptologia.com/estudios/comparar-alquiler-clermont-ferrand-fr-vs-malaga-es)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
